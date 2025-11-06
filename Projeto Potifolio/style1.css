@@ -1,0 +1,30 @@
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to left, #ff00f2c4, rgb(2, 110, 252)); 
+    box-shadow: 0 2px 5px darkmagenta;
+    border-radius: 1rem;
+       
+}
+
+#contato a {
+    text-decoration: none;
+}
+#contato a:hover {
+text-decoration: underline;
+color: darkmagenta;
+}
+
+section {
+    font-family: 'Courier New', Courier, monospace;
+border-radius: 1rem;
+padding: 2.5rem;
+margin: 20px auto;
+width: 1200px;
+background-color: lightgray;
+box-shadow: 0 2px 5px darkmagenta;
+
+}
+
